@@ -1,7 +1,8 @@
 
-### Usage
-Run the development server with the following command:
 
+### Usage
+
+Run the development server with the following command:
 
 ```bash
 npm run dev
