@@ -1,7 +1,8 @@
 
 ### Usage
+Run the development server with the following command:
 
-This is change from main branch
+
 ```bash
 npm run dev
 ```
